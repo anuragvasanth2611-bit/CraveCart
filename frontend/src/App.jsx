@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "https://cravecart-5vuz.onrender.com";
+const API = "https://cravecart-5vuz.onrender.com/api";
 
 const money = (n) => `₹${Number(n).toFixed(0)}`;
 
